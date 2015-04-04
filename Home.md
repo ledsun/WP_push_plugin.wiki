@@ -8,3 +8,5 @@ curl --header "Authorization: key=AIzaSyA-uX-p3-PVjN_Te8OvJ55QfvHhGQH_-mE" --hea
 ```
 <link rel="manifest" href="manifest.json">
 ```
+
+https://from4f.sakura.ne.jp/sw/
